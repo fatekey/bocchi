@@ -4,26 +4,37 @@ import { PricingPlan } from '../types';
 
 const plans: PricingPlan[] = [
   {
-    name: 'Professional',
+    name: 'SME Pack',
+    price: 'เริ่มต้น 15,xxx',
+    features: [
+      'พัฒนาเว็บไซต์/Landing Page',
+      'รองรับการแสดงผลทุกหน้าจอ',
+      'ระบบจัดการเนื้อหา (CMS)',
+      'เชื่อมต่อ Social Media',
+      'ดูแลระบบพื้นฐาน 1 ปี',
+    ],
+  },
+  {
+    name: 'Corporate',
     price: '要相談',
     features: [
-      '無制限に生成',
-      '高音質 (WAV/FLAC)',
-      '商用利用ライセンス',
-      'ステムデータ（パラ）書き出し',
-      '優先メールサポート',
+      'SME Pack ทุกฟีเจอร์',
+      'ระบบ Web Application เฉพาะทาง',
+      'เชื่อมต่อระบบ API ภายนอก',
+      'SEO Optimization ขั้นสูง',
+      'ระบบความปลอดภัยระดับสากล',
     ],
     recommended: true,
   },
   {
     name: 'Enterprise',
-    price: '要相談',
+    price: 'Custom',
     features: [
-      'Professionalプランの全機能',
-      '専用APIアクセス権',
-      'カスタムモデルのファインチューニング',
-      '著作権完全譲渡オプション',
-      '専任担当者サポート (SLA付き)',
+      'Corporate ทุกฟีเจอร์',
+      'ระบบ AI & Big Data Analysis',
+      'Cloud Migration แบบครบวงจร',
+      'ดูแลระบบแบบ 24/7 (SLA)',
+      'ทีมที่ปรึกษาด้าน Tech ส่วนตัว',
     ],
   },
 ];
@@ -49,32 +60,32 @@ const Pricing: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-3xl font-extrabold text-white sm:text-4xl">
-            プランのご案内
+            แพ็กเกจการให้บริการ
           </h2>
           <p className="mt-4 text-xl text-gray-400">
-            現在は企業様向けのサービスとして提供しております。<br/>
-            導入に関するご相談は下記よりお問い合わせください。
+            เรามีโซลูชันที่เหมาะสมสำหรับธุรกิจทุกขนาด<br/>
+            พร้อมให้คำปรึกษาและออกแบบตามงบประมาณของคุณ
           </p>
         </div>
 
-        <div className="flex flex-col md:flex-row justify-center gap-8">
+        <div className="flex flex-col lg:flex-row justify-center gap-8">
           {plans.map((plan) => (
             <div 
               key={plan.name}
-              className={`relative rounded-2xl p-8 transition-transform hover:scale-105 duration-300 w-full md:max-w-md flex flex-col ${
+              className={`relative rounded-2xl p-8 transition-transform hover:scale-105 duration-300 w-full lg:max-w-[350px] flex flex-col ${
                 plan.recommended 
-                  ? 'bg-[#1a1a24] border-2 border-neon-pink shadow-[0_0_30px_rgba(255,0,255,0.15)]' 
+                  ? 'bg-[#1a1a24] border-2 border-neon-blue shadow-[0_0_30px_rgba(0,243,255,0.15)]' 
                   : 'bg-white/5 border border-white/10'
               }`}
             >
               {plan.recommended && (
-                <div className="absolute top-0 right-0 -mt-4 mr-4 bg-neon-pink text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wide">
-                  Popular
+                <div className="absolute top-0 right-0 -mt-4 mr-4 bg-neon-blue text-deep-dark text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wide">
+                  Recommended
                 </div>
               )}
               <h3 className="text-xl font-bold text-white">{plan.name}</h3>
               <div className="mt-4 flex items-baseline">
-                <span className="text-3xl font-extrabold text-white tracking-tight">{plan.price}</span>
+                <span className="text-2xl font-extrabold text-white tracking-tight">{plan.price === '要相談' ? 'ราคาตามโปรเจกต์' : plan.price}</span>
               </div>
               <ul className="mt-8 space-y-4 flex-1">
                 {plan.features.map((feature) => (
@@ -90,12 +101,12 @@ const Pricing: React.FC = () => {
                   onClick={scrollToContact}
                   className={`flex items-center justify-center w-full py-3 px-4 rounded-lg font-bold transition-colors cursor-pointer ${
                     plan.recommended
-                      ? 'bg-neon-pink hover:bg-fuchsia-600 text-white'
+                      ? 'bg-neon-blue hover:bg-white text-deep-dark'
                       : 'bg-white/10 hover:bg-white/20 text-white'
                   }`}
                 >
                   <Mail className="w-4 h-4 mr-2" />
-                  お問い合わせ
+                  ขอใบเสนอราคา
                 </a>
               </div>
             </div>

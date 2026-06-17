@@ -28,14 +28,14 @@ const Hero: React.FC = () => {
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <h1 className="text-5xl md:text-7xl font-black tracking-tight mb-6">
-          <span className="block text-white mb-2">魂を揺さぶる</span>
-          <span className="gradient-text">AIロック</span>
-          <span className="block text-white mt-2">生成エンジン</span>
+          <span className="block text-white mb-2">ขับเคลื่อนธุรกิจสู่</span>
+          <span className="gradient-text">อนาคตดิจิทัล</span>
+          <span className="block text-white mt-2">ด้วยโซลูชันอัจฉริยะ</span>
         </h1>
         
         <p className="mt-4 max-w-2xl mx-auto text-xl text-gray-400">
-          BocchiRock Techは、AI技術でロックミュージックの作曲、アレンジ、マスタリングを革新します。
-          企業・プロフェッショナル向けの商用利用可能なサウンドを提供。
+          Bochi Tech มอบนวัตกรรมซอฟต์แวร์ระดับโลก และบริการคลาวด์ที่ปรับแต่งมาเพื่อธุรกิจไทย
+          ช่วยให้คุณก้าวข้ามทุกขีดจำกัดในการแข่งขันยุคใหม่
         </p>
 
         <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
@@ -45,14 +45,14 @@ const Hero: React.FC = () => {
             className="group flex items-center justify-center px-8 py-3 text-base font-bold rounded-full text-deep-dark bg-neon-blue hover:bg-white transition-all duration-300 shadow-[0_0_20px_rgba(0,243,255,0.5)] hover:shadow-[0_0_30px_rgba(0,243,255,0.8)] cursor-pointer"
           >
             <Play className="w-5 h-5 mr-2 fill-current" />
-            デモを聴く
+            ดูผลงานของเรา
           </a>
           <a 
             href="#contact"
             onClick={(e) => scrollToSection(e, '#contact')}
             className="flex items-center justify-center px-8 py-3 text-base font-bold rounded-full text-white border border-white/20 hover:bg-white/10 transition-all duration-300 cursor-pointer"
           >
-            お問い合わせ
+            ขอคำปรึกษาฟรี
             <ArrowRight className="w-5 h-5 ml-2" />
           </a>
         </div>
@@ -60,20 +60,20 @@ const Hero: React.FC = () => {
         {/* Stats */}
         <div className="mt-20 grid grid-cols-2 md:grid-cols-4 gap-8 border-t border-white/10 pt-8">
           <div>
-            <div className="text-3xl font-bold text-white">100k+</div>
-            <div className="text-sm text-gray-500 uppercase tracking-wider">生成された楽曲</div>
+            <div className="text-3xl font-bold text-white">250+</div>
+            <div className="text-sm text-gray-500 uppercase tracking-wider">โครงการที่สำเร็จ</div>
           </div>
           <div>
-            <div className="text-3xl font-bold text-white">0.5s</div>
-            <div className="text-sm text-gray-500 uppercase tracking-wider">生成速度</div>
+            <div className="text-3xl font-bold text-white">99.9%</div>
+            <div className="text-sm text-gray-500 uppercase tracking-wider">ความพึงพอใจ</div>
           </div>
           <div>
             <div className="text-3xl font-bold text-white">24/7</div>
-            <div className="text-sm text-gray-500 uppercase tracking-wider">稼働時間</div>
+            <div className="text-sm text-gray-500 uppercase tracking-wider">ทีมสนับสนุน</div>
           </div>
           <div>
-            <div className="text-3xl font-bold text-white">Pro</div>
-            <div className="text-sm text-gray-500 uppercase tracking-wider">スタジオ品質</div>
+            <div className="text-3xl font-bold text-white">Global</div>
+            <div className="text-sm text-gray-500 uppercase tracking-wider">มาตรฐานสากล</div>
           </div>
         </div>
       </div>

@@ -4,33 +4,33 @@ import { Feature } from '../types';
 
 const features: Feature[] = [
   {
-    title: 'AI リフ・ジェネレーター',
-    description: '伝説的なロックリフの構造を学習したAIが、あなただけのオリジナルのギターリフを瞬時に生成します。',
+    title: 'ซอฟต์แวร์เฉพาะทาง',
+    description: 'ออกแบบและพัฒนาซอฟต์แวร์ที่ตอบโจทย์ธุรกิจของคุณโดยเฉพาะ เพื่อเพิ่มประสิทธิภาพในการทำงานสูงสุด',
     icon: <Zap className="h-8 w-8 text-neon-blue" />,
   },
   {
-    title: 'ダイナミック・ドラム',
-    description: '曲の展開に合わせて、激しいフィルインから落ち着いたリズムまで、ドラムパターンを自動最適化。',
+    title: 'โมบายแอปพลิเคชัน',
+    description: 'สร้างประสบการณ์การใช้งานที่ยอดเยี่ยมบน iOS และ Android ด้วยเทคโนโลยีที่ทันสมัยที่สุด',
     icon: <Music4 className="h-8 w-8 text-neon-pink" />,
   },
   {
-    title: 'ボーカル・シンセシス',
-    description: '歌詞を入力するだけで、感情豊かなロックボーカルを生成。デスボイスからバラードまで対応。',
+    title: 'เอไอและแมชชีนเลิร์นนิง',
+    description: 'นำพลังของ AI มาช่วยในการวิเคราะห์ข้อมูลและตัดสินใจ เพื่อสร้างความได้เปรียบทางธุรกิจ',
     icon: <Mic2 className="h-8 w-8 text-cyan-400" />,
   },
   {
-    title: 'プロ級ミキシング',
-    description: '各楽器の周波数を自動で調整。ガレージバンドの音源も、スタジオ品質のマスタリングへ。',
+    title: 'โครงสร้างพื้นฐานคลาวด์',
+    description: 'ย้ายและจัดการระบบของคุณบนคลาวด์ (AWS, Azure, GCP) อย่างปลอดภัยและปรับขนาดได้',
     icon: <Sliders className="h-8 w-8 text-fuchsia-400" />,
   },
   {
-    title: 'マルチトラック出力',
-    description: '生成された楽曲はステムデータ（パラデータ）としてエクスポート可能。DAWでの編集も自由自在。',
+    title: 'โซลูชันอีคอมเมิร์ซ',
+    description: 'แพลตฟอร์มการขายออนไลน์แบบครบวงจร ที่ช่วยให้ธุรกิจของคุณเติบโตในตลาดดิจิทัล',
     icon: <Layers className="h-8 w-8 text-purple-400" />,
   },
   {
-    title: '著作権フリー',
-    description: '生成されたすべての楽曲の権利はあなたに帰属します。YouTubeやSpotifyでの配信も問題ありません。',
+    title: 'ความปลอดภัยทางไซเบอร์',
+    description: 'ปกป้องข้อมูลสำคัญของธุรกิจด้วยมาตรฐานความปลอดภัยระดับสากล และการเฝ้าระวังตลอด 24 ชม.',
     icon: <Share2 className="h-8 w-8 text-green-400" />,
   },
 ];
@@ -40,12 +40,12 @@ const Features: React.FC = () => {
     <section id="features" className="py-20 bg-deep-dark relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="text-sm font-semibold text-neon-blue tracking-wide uppercase">Features</h2>
+          <h2 className="text-sm font-semibold text-neon-blue tracking-wide uppercase">Services</h2>
           <p className="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-white sm:text-4xl">
-            バンドメンバーは、もう探さなくていい
+            โซลูชันครบวงจรสำหรับธุรกิจคุณ
           </p>
           <p className="mt-4 max-w-2xl text-xl text-gray-400 mx-auto">
-            BocchiRock Techの強力なAIエンジンが、あなたのクリエイティビティを爆発させます。
+            Bochi Tech ผสมผสานเทคโนโลยีและความคิดสร้างสรรค์ เพื่อสร้างนวัตกรรมที่ยั่งยืน
           </p>
         </div>
 

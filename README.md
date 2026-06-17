@@ -1,20 +1,43 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Bochi Tech (บ๊อคชี่ เทค)
 
-# Run and deploy your AI Studio app
+Professional corporate website for Bochi Tech, a leading Digital Solutions & Software Development agency based in Bangkok, Thailand.
 
-This contains everything you need to run your app locally.
+## Features
 
-View your app in AI Studio: https://ai.studio/apps/drive/1hpZJOU5qFjVTVZR8XzGV7l9ePznTg53M
+- **Modern Responsive Design:** Built with React, TypeScript, and Tailwind CSS.
+- **Thai & English Localization:** Optimized for the Thai market with appropriate fonts and cultural context.
+- **Service Showcases:** Detailed sections for Custom Software, AI, Cloud, and more.
+- **Portfolio Grid:** Interactive display of successful projects.
+- **Service Packages:** Clear and transparent pricing structure for SMEs and Enterprises.
+- **Lead Generation:** Integrated contact form and office location details.
 
-## Run Locally
+## Tech Stack
 
-**Prerequisites:**  Node.js
+- **Frontend:** React 19, TypeScript
+- **Styling:** Tailwind CSS
+- **Icons:** Lucide React
+- **Build Tool:** Vite
 
+## Domain
+
+Live at: [bochi.tech](https://bochi.tech)
+
+## Getting Started
 
 1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+   ```bash
+   npm install
+   ```
+
+2. Run development server:
+   ```bash
+   npm run dev
+   ```
+
+3. Build for production:
+   ```bash
+   npm run build
+   ```
+
+---
+© 2026 Bochi Tech Co., Ltd. All rights reserved.

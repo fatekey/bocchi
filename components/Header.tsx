@@ -3,11 +3,11 @@ import { Menu, X, Zap } from 'lucide-react';
 import { NavItem } from '../types';
 
 const navItems: NavItem[] = [
-  { label: 'ホーム', href: '#hero' },
-  { label: '機能', href: '#features' },
-  { label: 'デモ', href: '#demo' },
-  { label: '料金プラン', href: '#pricing' },
-  { label: 'お問い合わせ', href: '#contact' },
+  { label: 'หน้าแรก', href: '#hero' },
+  { label: 'บริการ', href: '#features' },
+  { label: 'ผลงาน', href: '#demo' },
+  { label: 'แพ็กเกจ', href: '#pricing' },
+  { label: 'ติดต่อเรา', href: '#contact' },
 ];
 
 const Header: React.FC = () => {
@@ -57,7 +57,7 @@ const Header: React.FC = () => {
           <div className="flex-shrink-0 flex items-center cursor-pointer" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
             <Zap className="h-8 w-8 text-neon-blue mr-2" />
             <span className="font-bold text-2xl tracking-tighter text-white">
-              Bocchi<span className="text-neon-pink">Rock</span>
+              Bochi<span className="text-neon-pink">Tech</span>
             </span>
           </div>
 
